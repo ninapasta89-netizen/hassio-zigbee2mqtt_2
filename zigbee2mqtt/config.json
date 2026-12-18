@@ -89,5 +89,6 @@
     },
     "watchdog": "str?",
     "force_onboarding": "bool?"
-  }
+  },
+  "image": "ghcr.io/zigbee2mqtt/zigbee2mqtt-hassio-{arch}"
 }
