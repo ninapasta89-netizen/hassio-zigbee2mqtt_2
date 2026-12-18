@@ -89,5 +89,5 @@
     },
     "watchdog": "str?",
     "force_onboarding": "bool?"
-  },
+  }
 }
